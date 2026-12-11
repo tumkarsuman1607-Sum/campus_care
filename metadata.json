@@ -1,0 +1,6 @@
+{
+  "name": "Campus Complaint Portal",
+  "description": "VTU BCS586 campus grievance management portal for students and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
